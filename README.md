@@ -3,7 +3,7 @@ Upload data, clean it, explore it, and (for the Telco demo) get actions you can 
 
 ## Run (Python 3.10+)
     pip install -r requirements.txt
-    python core.py          # downloads demo data once; do this before the venue
+    python core.py          
     streamlit run app.py
 
 Test: `python test_app.py`. Download link if needed (save as data/telco.csv):
